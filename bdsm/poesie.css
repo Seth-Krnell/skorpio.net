@@ -1,0 +1,15 @@
+A {
+	color: 99cccc;
+	text-decoration: none;
+}
+A:Visited {
+	color: 99cccc;
+	text-decoration: none;
+}
+
+A:Active , A:Hover  {
+	color: White;
+	text-decoration: blink;
+}
+
+
